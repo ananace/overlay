@@ -79,7 +79,7 @@ fi
 
 SRC_URI+=" ${NUGET_URIS} "
 
-LICENSE="GPL-3.0"
+LICENSE="GPL-3"
 SLOT="0"
 
 DOTNET_PKG_BAD_PROJECTS=( "${S}/Knossos.NET.Android/Knossos.NET.Android.csproj" )
